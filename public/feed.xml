@@ -7,9 +7,19 @@
       <language>en-us</language>
       <managingEditor>dev@stb.id.au (Shane Boulden)</managingEditor>
       <webMaster>dev@stb.id.au (Shane Boulden)</webMaster>
-      <lastBuildDate>Tue, 29 Sep 2026 00:00:00 GMT</lastBuildDate>
+      <lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
       <atom:link href="https://stb.id.au/feed.xml" rel="self" type="application/rss+xml"/>
       
+  <item>
+    <guid>https://stb.id.au/blog/rhacs-known-exploits</guid>
+    <title>RHACS v5 - Identifying known exploits</title>
+    <link>https://stb.id.au/blog/rhacs-known-exploits</link>
+    <description>The advent of highly capable AI has led to a surge in CVE numbers and exploits. In this article, I want to look at a new feature in Red Hat Advanced Cluster Security for Kubernetes (RHACS) v5 helping identify known exploited CVEs before they become a problem.</description>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <author>dev@stb.id.au (Shane Boulden)</author>
+    <category>rhacs</category><category>openshift</category><category>vulnerability</category><category>security</category><category>kubernetes</category><category>known</category><category>exploits</category>
+  </item>
+
   <item>
     <guid>https://stb.id.au/blog/whose-cve-is-it-anyway</guid>
     <title>Whose CVE is it anyway?</title>
